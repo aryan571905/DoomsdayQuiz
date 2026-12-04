@@ -18,7 +18,7 @@ background-image:radial-gradient(2px 2px at 20% 30%,var(--gold),transparent),rad
 background-size:300px 300px;animation:tw 4s linear infinite}
 @keyframes tw{0%,100%{opacity:.3;transform:translateY(0)}50%{opacity:.9;transform:translateY(-12px)}}
 canvas{position:fixed;inset:0;pointer-events:none;z-index:5}
-.wrap{max-width:740px;margin:0 auto;padding:36px 0;position:relative;z-index:2}
+.wrap{max-width:740px;margin:0 auto;padding:36px 0 96px;position:relative;z-index:2}
 h1,h2,h3,.btn{font-family:'Cinzel',Georgia,serif}
 h1{font-size:clamp(28px,7vw,54px);text-align:center;margin:0;letter-spacing:.08em;font-weight:900;
 background:linear-gradient(90deg,var(--silver),var(--gold),var(--fire),var(--gold),var(--silver));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 5s linear infinite;filter:drop-shadow(0 0 7px rgba(205,156,11,.3))}
@@ -50,7 +50,7 @@ h2{font-size:clamp(20px,4vw,27px);margin:8px 0 18px;line-height:1.35}
 body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;background:radial-gradient(ellipse at center,transparent 40%,rgba(0,0,0,.8))}
 .btn:active,.btn.sel{background:linear-gradient(90deg,#c9d0d8,#fff);color:#0a0a0a;border-color:#fff;box-shadow:none}
 .pt{width:180px;height:180px;margin:8px auto;display:block;filter:drop-shadow(0 0 8px rgba(205,156,11,.45));animation:fl 3s ease-in-out infinite}
-#mu{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:9;font-family:'Cinzel',serif;font-size:13px;letter-spacing:.08em;color:var(--ink);background:rgba(3,18,11,.85);border:1px solid var(--gold);border-radius:30px;padding:10px 16px;cursor:pointer;box-shadow:0 0 7px rgba(205,156,11,.3)}
+#mu{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:9;font-family:'Cinzel',serif;font-size:13px;letter-spacing:.08em;color:var(--ink);background:rgba(3,18,11,.85);border:1px solid var(--gold);border-radius:30px;padding:10px 16px;cursor:pointer;box-shadow:0 0 7px rgba(205,156,11,.3)}
 #mu:hover{background:var(--gold);color:var(--g1)}
 </style>
 </head>
